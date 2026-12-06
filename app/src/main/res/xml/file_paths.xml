@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- Camera captures for the web page's <input type=file capture>. -->
+    <cache-path name="camera" path="camera/" />
+    <!-- Files the web page asks to share (Photo studio, Brand studio). -->
+    <cache-path name="shared" path="shared/" />
+</paths>

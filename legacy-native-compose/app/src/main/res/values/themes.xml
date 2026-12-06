@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.TravelOSIndia" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/tos_bg</item>
+        <item name="android:colorBackground">@color/tos_bg</item>
+    </style>
+</resources>

@@ -1,0 +1,102 @@
+{
+  "name": "Travel OS Home to Destination",
+  "short_name": "Travel OS",
+  "description": "One Platform. Every Journey. Plan trips, fares, packages and safety — Home to Destination.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#05060C",
+  "theme_color": "#0A58CA",
+  "lang": "en-IN",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "id": "./",
+  "categories": [
+    "travel",
+    "navigation"
+  ],
+  "shortcuts": [
+    {
+      "name": "Packages",
+      "short_name": "Packages",
+      "url": "./index.html?go=packages",
+      "icons": [
+        {
+          "src": "icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Fair fare",
+      "short_name": "Fare",
+      "url": "./index.html?go=fare",
+      "icons": [
+        {
+          "src": "icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "SOS",
+      "short_name": "SOS",
+      "url": "./index.html?go=sos",
+      "icons": [
+        {
+          "src": "icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "screenshots/home.png",
+      "sizes": "810x1440",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Home to Destination"
+    },
+    {
+      "src": "screenshots/packages.png",
+      "sizes": "810x1440",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Packages across India"
+    },
+    {
+      "src": "screenshots/temples.png",
+      "sizes": "810x1440",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Temples and yatra"
+    },
+    {
+      "src": "screenshots/saathi.png",
+      "sizes": "810x1440",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Travel Saathi Mitra"
+    }
+  ]
+}

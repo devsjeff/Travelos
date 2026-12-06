@@ -1,0 +1,102 @@
+{
+ "_help": "OWNER FILE — partners who have JOINED Travel OS. The app shows ONLY what is written here (nothing is invented). Steps: (1) a hotel/shop applies in the app -> you get the application on WhatsApp, (2) you check them yourself (documents, phone call, visit), (3) you add them below and re-upload the files to Cloudflare. Set \"verified\": true ONLY after you have checked. Use \"active\": false to hide one. Write only prices the partner has confirmed. Phone = the public business number the partner agreed to show (10 digits). Later this file is replaced by the database (see docs/DEVELOPER_GUIDE.md).",
+ "_example_hotel": {
+  "name": "Hotel Example",
+  "type": "Hotel",
+  "city": "Lucknow",
+  "area": "Hazratganj",
+  "from": 1500,
+  "phone": "9XXXXXXXXX",
+  "facilities": "AC, WiFi, Parking, Veg food",
+  "foreign": true,
+  "about": "Short honest description.",
+  "verified": false,
+  "active": true
+ },
+ "_example_seller": {
+  "name": "Example Sweets",
+  "sells": "Food & sweets",
+  "city": "Lucknow",
+  "area": "Aminabad",
+  "from": 200,
+  "phone": "9XXXXXXXXX",
+  "about": "Short honest description.",
+  "verified": false,
+  "active": true
+ },
+ "hotels": [],
+ "sellers": [],
+ "_example_cab": {
+  "name": "Ramesh Cab Service",
+  "vehicle": "Sedan",
+  "city": "Lucknow",
+  "areas": "Lucknow, Kanpur, Ayodhya",
+  "rate": 14,
+  "phone": "9XXXXXXXXX",
+  "verified": false,
+  "active": true
+ },
+ "cabs": [],
+ "_example_package": {
+  "id": "AG001-kashmir",
+  "agency": "Example Travels",
+  "phone": "9XXXXXXXXX",
+  "title": "Kashmir Paradise 5 Nights / 6 Days",
+  "place": "Srinagar",
+  "state": "Jammu & Kashmir",
+  "type": "hill",
+  "nights": 5,
+  "days": 6,
+  "price": 14999,
+  "price_note": "per person, twin sharing, from Delhi",
+  "includes": [
+   "Hotel stay",
+   "Sightseeing",
+   "Transport",
+   "Breakfast & dinner"
+  ],
+  "excludes": [
+   "Flights / train",
+   "Personal expenses"
+  ],
+  "highlights": [
+   "Dal Lake shikara",
+   "Gulmarg gondola",
+   "Pahalgam"
+  ],
+  "photos": [
+   "photos/example1.jpg",
+   "photos/example2.jpg"
+  ],
+  "live": false,
+  "active": true,
+  "valid_until": "2026-12-31"
+ },
+ "packages": [],
+ "_packages_help": "AGENCY PACKAGES. Copy _example_package into 'packages', fill the agency's confirmed details, put their photos in the 'photos' folder (or use https image links), set \"live\": true to show it in the app, false to hide. Price = what the agency confirmed in writing. Remove or set live:false any time and re-upload — it disappears from the app.",
+ "_events_help": "EVENTS / MOVIES / CONCERTS. Copy _example_event into 'events', fill the organiser's confirmed details, add photos (up to 9) in the 'photos' folder or https links, set \"live\": true to show it in the app, false to hide. Optional title_hi / about_hi (Hindi) and title_hl / about_hl (Hinglish) show in that language. Past dates hide automatically. Price = what the organiser confirmed.",
+ "_example_event": {
+  "id": "EV001-example",
+  "organiser": "Example Events",
+  "phone": "9XXXXXXXXX",
+  "title": "Example Live Concert",
+  "title_hi": "उदाहरण लाइव कॉन्सर्ट",
+  "kind": "concert",
+  "city": "Lucknow",
+  "venue": "Example Ground",
+  "date": "2026-12-31",
+  "time": "7:00 PM",
+  "lang": "Hindi",
+  "price": 999,
+  "price_note": "per ticket",
+  "link": "",
+  "about": "Short details: gates open time, age limit, what is included.",
+  "about_hi": "छोटी जानकारी: गेट कब खुलेंगे, उम्र सीमा, क्या शामिल है।",
+  "photos": [
+   "photos/example-event.jpg"
+  ],
+  "live": false,
+  "active": true
+ },
+ "events": []
+}

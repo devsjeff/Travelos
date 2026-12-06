@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.TravelOSIndia" parent="Theme.TravelOSIndia.Base">
+        <!-- The app paints its own bar colours (see SystemBars.kt); stop Android adding a grey scrim. -->
+        <item name="android:enforceNavigationBarContrast">false</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+    </style>
+</resources>

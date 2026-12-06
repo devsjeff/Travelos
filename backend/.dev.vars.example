@@ -1,0 +1,12 @@
+# Server secrets for LOCAL testing. Copy to ".dev.vars" (never commit it, never share it).
+# For the live Worker set the same names with:  npx wrangler secret put NAME
+
+# 32+ random characters. Signs login sessions.
+AUTH_SECRET=
+# 12+ characters. Type it once in the app (Menu > Owner access) to make your account the owner.
+OWNER_SETUP_CODE=
+# Optional: live Travel Saathi AI. Leave empty to use the built-in guide.
+ANTHROPIC_API_KEY=
+# Optional: AI model id (default claude-sonnet-5-5) and the website allowed to call the API from a browser.
+AI_MODEL=
+ALLOWED_ORIGIN=

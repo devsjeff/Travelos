@@ -1,0 +1,21 @@
+# Cloudflare Worker config. All resources live in the OWNER's Cloudflare account.
+name = "travelos-api"
+main = "src/worker.js"
+compatibility_date = "2025-01-01"
+compatibility_flags = ["nodejs_compat"]
+
+# Strings and records: Cloudflare D1.  Create once:  npx wrangler d1 create travelos-db   (paste the id below)
+[[d1_databases]]
+binding = "DB"
+database_name = "travelos-db"
+database_id = "PASTE_D1_DATABASE_ID_HERE"
+
+# Photos: Cloudflare R2.  Create once:  npx wrangler r2 bucket create travelos-photos
+[[r2_buckets]]
+binding = "PHOTOS"
+bucket_name = "travelos-photos"
+
+# Secrets are never written here. Set each with:  npx wrangler secret put NAME
+#   AUTH_SECRET        (required) 32+ random characters, signs login sessions
+#   OWNER_SETUP_CODE   (required) 12+ characters, makes your account the owner
+#   ANTHROPIC_API_KEY  (optional) turns on live Travel Saathi

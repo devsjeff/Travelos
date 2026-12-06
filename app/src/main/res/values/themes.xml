@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Same dark "space" colour as the web app's background_color (#05060C), so there is no white flash
+         between the system splash and the web page's own opening animation. -->
+    <style name="Theme.TravelOSIndia.Base" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/tos_bg</item>
+        <item name="android:colorBackground">@color/tos_bg</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <!-- The website is light, so its confirm()/alert() boxes are light too (the system default would be dark here). -->
+        <item name="android:alertDialogTheme">@style/Theme.TravelOSIndia.Dialog</item>
+    </style>
+
+    <style name="Theme.TravelOSIndia" parent="Theme.TravelOSIndia.Base" />
+
+    <style name="Theme.TravelOSIndia.Dialog" parent="android:Theme.DeviceDefault.Light.Dialog.Alert" />
+</resources>

@@ -1,0 +1,19 @@
+{
+  "name": "travelos-api",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/worker.test.mjs",
+    "local": "node test/local-server.mjs",
+    "dev": "wrangler dev",
+    "db:init": "wrangler d1 execute travelos-db --local --file=schema.sql",
+    "db:init:remote": "wrangler d1 execute travelos-db --remote --file=schema.sql",
+    "deploy": "wrangler deploy"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "latest"
+  },
+  "devDependencies": {
+    "wrangler": "^4"
+  }
+}

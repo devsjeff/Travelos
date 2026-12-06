@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Travel OS India</string>
+    <string name="no_app_for_link">No app found to open this link</string>
+    <string name="choose_file">Choose a file</string>
+    <string name="file_saved_failed">Could not save the file</string>
+    <string name="share_via">Share via</string>
+    <string name="close_page">Back</string>
+    <string name="web_view_missing">Android System WebView is not available on this phone. Please update it in Google Play, then open the app again.</string>
+</resources>

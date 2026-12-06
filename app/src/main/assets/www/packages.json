@@ -1,0 +1,21 @@
+{
+  "_help": "OWNER FILE (partner agencies / your own ready packages). Add entries under \"packages\", then re-upload to Cloudflare. The app already has 251 places built in; this list is OPTIONAL. Prices here are shown as written, so write only prices you have confirmed. Set \"verified\": true ONLY after you have checked the agency yourself. Max 20.",
+  "_example": {
+    "id": "my-pkg-1",
+    "city": "Manali",
+    "emoji": "⛰️",
+    "title": "Manali 4N/5D",
+    "title_hi": "मनाली 4 रात/5 दिन",
+    "who": "Families, couples",
+    "days": "4N/5D",
+    "budget": "Rs ____ per person (confirmed)",
+    "itinerary": [
+      "Day 1: ...",
+      "Day 2: ..."
+    ],
+    "includes": "Stay, breakfast, cab (edit)",
+    "partner": "Agency name (optional)",
+    "verified": false
+  },
+  "packages": []
+}
